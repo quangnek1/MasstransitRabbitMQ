@@ -1,0 +1,208 @@
+2026-05-15 14:14:40.825 +07:00 [INF] Configured endpoint SendSmsWhenReceivedSmsEvent, Consumer: MasstransitRabbitMQ.Consumer.API.MessageBus.Consumers.Events.SendSmsWhenReceivedSmsEventConsumer
+2026-05-15 14:14:40.991 +07:00 [DBG] Starting bus instances: IBus
+2026-05-15 14:14:41.000 +07:00 [DBG] Starting bus: "rabbitmq://localhost/duyquang"
+2026-05-15 14:14:41.072 +07:00 [DBG] Connect: guest@localhost:5672/duyquang
+2026-05-15 14:14:41.183 +07:00 [INF] Now listening on: http://localhost:5087
+2026-05-15 14:14:41.229 +07:00 [DBG] Connected: guest@localhost:5672/duyquang (address: amqp://localhost:5672, local: 57915)
+2026-05-15 14:14:41.304 +07:00 [DBG] Endpoint Ready: "rabbitmq://localhost/duyquang/AIV1057_MasstransitRabbitMQConsumerAPI_bus_mbhyyyyzjigpqq86bdxmrwpbf8?temporary=true"
+2026-05-15 14:14:41.341 +07:00 [DBG] Declare queue: name: SendSmsWhenReceivedSmsEvent, durable, consumer-count: 0 message-count: 0
+2026-05-15 14:14:41.360 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-15 14:14:41.362 +07:00 [DBG] Declare exchange: name: SendSmsWhenReceivedSmsEvent, type: fanout, durable
+2026-05-15 14:14:41.367 +07:00 [INF] Hosting environment: Development
+2026-05-15 14:14:41.373 +07:00 [INF] Content root path: D:\12. .NET CleanCode\MasstransitRabbitMQ\src\MasstransitRabbitMQ.Consumer.API
+2026-05-15 14:14:41.378 +07:00 [DBG] Declare exchange: name: MasstransitRabbitMQ.Contract.IntegrationEvents:DomainEvent-SmsNotificationEvent, type: fanout, durable
+2026-05-15 14:14:41.429 +07:00 [DBG] Bind queue: source: SendSmsWhenReceivedSmsEvent, destination: SendSmsWhenReceivedSmsEvent
+2026-05-15 14:14:41.470 +07:00 [DBG] Bind exchange: source: MasstransitRabbitMQ.Contract.IntegrationEvents:DomainEvent-SmsNotificationEvent, destination: SendSmsWhenReceivedSmsEvent
+2026-05-15 14:14:41.536 +07:00 [DBG] Consumer Ok: "rabbitmq://localhost/duyquang/SendSmsWhenReceivedSmsEvent" - amq.ctag-izQEcPueiqFOBYjGkKMaQw
+2026-05-15 14:14:41.542 +07:00 [DBG] Endpoint Ready: "rabbitmq://localhost/duyquang/SendSmsWhenReceivedSmsEvent"
+2026-05-15 14:14:41.547 +07:00 [INF] Bus started: "rabbitmq://localhost/duyquang"
+2026-05-15 14:15:05.516 +07:00 [INF] Received SMS Notification Event: {"Name":"Sample SMS Notification","Description":"This is a sample SMS notification event.","Type":"sms","TransactionId":"00000000-0000-0000-0000-000000000000","Id":"bfe2f946-e72c-4848-84e1-c6bd82bd3be1","TimeStamp":"2026-05-15T14:14:57.0847400+07:00","$type":"SmsNotificationEvent"}
+2026-05-15 14:15:06.572 +07:00 [DBG] RECEIVE "rabbitmq://localhost/duyquang/SendSmsWhenReceivedSmsEvent" "3c7f0000-174d-4cd7-b56e-08deb251ab6e" MasstransitRabbitMQ.Contract.IntegrationEvents.DomainEvent+SmsNotificationEvent MasstransitRabbitMQ.Consumer.API.MessageBus.Consumers.Events.SendSmsWhenReceivedSmsEventConsumer("00:00:09.1944166")
+2026-05-15 15:41:24.942 +07:00 [INF] Configured endpoint SendEmailWhenReceivedEmailEvent, Consumer: MasstransitRabbitMQ.Consumer.API.MessageBus.Consumers.Events.SendEmailWhenReceivedEmailEventConsumer
+2026-05-15 15:41:25.093 +07:00 [INF] Configured endpoint SendSmsWhenReceivedSmsEvent, Consumer: MasstransitRabbitMQ.Consumer.API.MessageBus.Consumers.Events.SendSmsWhenReceivedSmsEventConsumer
+2026-05-15 15:41:25.450 +07:00 [DBG] Starting bus instances: IBus
+2026-05-15 15:41:25.468 +07:00 [DBG] Starting bus: "rabbitmq://localhost/duyquang"
+2026-05-15 15:41:25.654 +07:00 [DBG] Connect: guest@localhost:5672/duyquang
+2026-05-15 15:41:25.899 +07:00 [INF] Now listening on: http://localhost:5087
+2026-05-15 15:41:25.911 +07:00 [DBG] Connected: guest@localhost:5672/duyquang (address: amqp://localhost:5672, local: 58373)
+2026-05-15 15:41:26.096 +07:00 [DBG] Endpoint Ready: "rabbitmq://localhost/duyquang/AIV1057_MasstransitRabbitMQConsumerAPI_bus_qbuoyyyzjigpxifgbdxmrzp9d1?temporary=true"
+2026-05-15 15:41:26.177 +07:00 [DBG] Declare queue: name: SendSmsWhenReceivedSmsEvent, durable, consumer-count: 0 message-count: 0
+2026-05-15 15:41:26.210 +07:00 [DBG] Declare exchange: name: SendSmsWhenReceivedSmsEvent, type: fanout, durable
+2026-05-15 15:41:26.231 +07:00 [DBG] Declare exchange: name: MasstransitRabbitMQ.Contract.IntegrationEvents:DomainEvent-SmsNotificationEvent, type: fanout, durable
+2026-05-15 15:41:26.262 +07:00 [DBG] Declare queue: name: SendEmailWhenReceivedEmailEvent, durable, consumer-count: 0 message-count: 0
+2026-05-15 15:41:26.279 +07:00 [DBG] Bind queue: source: SendSmsWhenReceivedSmsEvent, destination: SendSmsWhenReceivedSmsEvent
+2026-05-15 15:41:26.298 +07:00 [DBG] Declare exchange: name: SendEmailWhenReceivedEmailEvent, type: fanout, durable
+2026-05-15 15:41:26.310 +07:00 [DBG] Declare exchange: name: MasstransitRabbitMQ.Contract.IntegrationEvents:DomainEvent-EmailNotificationEvent, type: fanout, durable
+2026-05-15 15:41:26.360 +07:00 [DBG] Bind queue: source: SendEmailWhenReceivedEmailEvent, destination: SendEmailWhenReceivedEmailEvent
+2026-05-15 15:41:26.369 +07:00 [DBG] Bind exchange: source: MasstransitRabbitMQ.Contract.IntegrationEvents:DomainEvent-SmsNotificationEvent, destination: SendSmsWhenReceivedSmsEvent
+2026-05-15 15:41:26.399 +07:00 [DBG] Bind exchange: source: MasstransitRabbitMQ.Contract.IntegrationEvents:DomainEvent-EmailNotificationEvent, destination: SendEmailWhenReceivedEmailEvent
+2026-05-15 15:41:26.431 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-15 15:41:26.440 +07:00 [INF] Hosting environment: Development
+2026-05-15 15:41:26.449 +07:00 [INF] Content root path: D:\12. .NET CleanCode\MasstransitRabbitMQ\src\MasstransitRabbitMQ.Consumer.API
+2026-05-15 15:41:26.495 +07:00 [DBG] Consumer Ok: "rabbitmq://localhost/duyquang/SendEmailWhenReceivedEmailEvent" - amq.ctag-GCY7VRl2hQnOLEVqS5jrjw
+2026-05-15 15:41:26.495 +07:00 [DBG] Consumer Ok: "rabbitmq://localhost/duyquang/SendSmsWhenReceivedSmsEvent" - amq.ctag-25FtiSZx2TPSLXj1FRQOHQ
+2026-05-15 15:41:26.538 +07:00 [DBG] Endpoint Ready: "rabbitmq://localhost/duyquang/SendEmailWhenReceivedEmailEvent"
+2026-05-15 15:41:26.551 +07:00 [DBG] Endpoint Ready: "rabbitmq://localhost/duyquang/SendSmsWhenReceivedSmsEvent"
+2026-05-15 15:41:26.564 +07:00 [INF] Bus started: "rabbitmq://localhost/duyquang"
+2026-05-15 15:52:23.688 +07:00 [INF] Configured endpoint SendEmailWhenReceivedEmailEvent, Consumer: MasstransitRabbitMQ.Consumer.API.MessageBus.Consumers.Events.SendEmailWhenReceivedEmailEventConsumer
+2026-05-15 15:52:23.738 +07:00 [INF] Configured endpoint SendSmsWhenReceivedSmsEvent, Consumer: MasstransitRabbitMQ.Consumer.API.MessageBus.Consumers.Events.SendSmsWhenReceivedSmsEventConsumer
+2026-05-15 15:52:23.872 +07:00 [DBG] Starting bus instances: IBus
+2026-05-15 15:52:23.881 +07:00 [DBG] Starting bus: "rabbitmq://localhost/duyquang"
+2026-05-15 15:52:23.933 +07:00 [DBG] Connect: guest@localhost:5672/duyquang
+2026-05-15 15:52:23.995 +07:00 [INF] Now listening on: http://localhost:5087
+2026-05-15 15:52:24.040 +07:00 [DBG] Connected: guest@localhost:5672/duyquang (address: amqp://localhost:5672, local: 63478)
+2026-05-15 15:52:24.068 +07:00 [DBG] Endpoint Ready: "rabbitmq://localhost/duyquang/AIV1057_MasstransitRabbitMQConsumerAPI_bus_rohyyyyzjigpx3gibdxmrz4ebc?temporary=true"
+2026-05-15 15:52:24.095 +07:00 [DBG] Declare queue: name: SendEmailWhenReceivedEmailEvent, durable, consumer-count: 0 message-count: 0
+2026-05-15 15:52:24.095 +07:00 [DBG] Declare queue: name: SendSmsWhenReceivedSmsEvent, durable, consumer-count: 0 message-count: 0
+2026-05-15 15:52:24.117 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-15 15:52:24.121 +07:00 [INF] Hosting environment: Development
+2026-05-15 15:52:24.122 +07:00 [DBG] Declare exchange: name: SendEmailWhenReceivedEmailEvent, type: fanout, durable
+2026-05-15 15:52:24.122 +07:00 [DBG] Declare exchange: name: SendSmsWhenReceivedSmsEvent, type: fanout, durable
+2026-05-15 15:52:24.123 +07:00 [INF] Content root path: D:\12. .NET CleanCode\MasstransitRabbitMQ\src\MasstransitRabbitMQ.Consumer.API
+2026-05-15 15:52:24.128 +07:00 [DBG] Declare exchange: name: MasstransitRabbitMQ.Contract.IntegrationEvents:DomainEvent-EmailNotificationEvent, type: fanout, durable
+2026-05-15 15:52:24.128 +07:00 [DBG] Declare exchange: name: MasstransitRabbitMQ.Contract.IntegrationEvents:DomainEvent-SmsNotificationEvent, type: fanout, durable
+2026-05-15 15:52:24.149 +07:00 [DBG] Bind queue: source: SendEmailWhenReceivedEmailEvent, destination: SendEmailWhenReceivedEmailEvent
+2026-05-15 15:52:24.157 +07:00 [DBG] Bind queue: source: SendSmsWhenReceivedSmsEvent, destination: SendSmsWhenReceivedSmsEvent
+2026-05-15 15:52:24.215 +07:00 [DBG] Bind exchange: source: MasstransitRabbitMQ.Contract.IntegrationEvents:DomainEvent-EmailNotificationEvent, destination: SendEmailWhenReceivedEmailEvent
+2026-05-15 15:52:24.215 +07:00 [DBG] Bind exchange: source: MasstransitRabbitMQ.Contract.IntegrationEvents:DomainEvent-SmsNotificationEvent, destination: SendSmsWhenReceivedSmsEvent
+2026-05-15 15:52:24.297 +07:00 [DBG] Consumer Ok: "rabbitmq://localhost/duyquang/SendSmsWhenReceivedSmsEvent" - amq.ctag-wXO0Xd64YgUpKQjFDyUYRQ
+2026-05-15 15:52:24.297 +07:00 [DBG] Consumer Ok: "rabbitmq://localhost/duyquang/SendEmailWhenReceivedEmailEvent" - amq.ctag-Wv_TVQFt1Ngeh3AxRnfObg
+2026-05-15 15:52:24.303 +07:00 [DBG] Endpoint Ready: "rabbitmq://localhost/duyquang/SendSmsWhenReceivedSmsEvent"
+2026-05-15 15:52:24.305 +07:00 [DBG] Endpoint Ready: "rabbitmq://localhost/duyquang/SendEmailWhenReceivedEmailEvent"
+2026-05-15 15:52:24.311 +07:00 [INF] Bus started: "rabbitmq://localhost/duyquang"
+2026-05-15 16:38:48.897 +07:00 [INF] Configured endpoint SendEmailWhenReceivedEmailEvent, Consumer: MasstransitRabbitMQ.Consumer.API.MessageBus.Consumers.Events.SendEmailWhenReceivedEmailEventConsumer
+2026-05-15 16:38:48.948 +07:00 [INF] Configured endpoint SendSmsWhenReceivedSmsEvent, Consumer: MasstransitRabbitMQ.Consumer.API.MessageBus.Consumers.Events.SendSmsWhenReceivedSmsEventConsumer
+2026-05-15 16:38:49.076 +07:00 [DBG] Starting bus instances: IBus
+2026-05-15 16:38:49.083 +07:00 [DBG] Starting bus: "rabbitmq://localhost/duyquang"
+2026-05-15 16:38:49.143 +07:00 [DBG] Connect: guest@localhost:5672/duyquang
+2026-05-15 16:38:49.262 +07:00 [DBG] Connected: guest@localhost:5672/duyquang (address: amqp://localhost:5672, local: 51562)
+2026-05-15 16:38:49.280 +07:00 [INF] Now listening on: http://localhost:5087
+2026-05-15 16:38:49.320 +07:00 [DBG] Endpoint Ready: "rabbitmq://localhost/duyquang/AIV1057_MasstransitRabbitMQConsumerAPI_bus_boryyyyzjigpxye8bdxmr3qrnm?temporary=true"
+2026-05-15 16:38:49.354 +07:00 [DBG] Declare queue: name: SendEmailWhenReceivedEmailEvent, durable, consumer-count: 0 message-count: 0
+2026-05-15 16:38:49.354 +07:00 [DBG] Declare queue: name: SendSmsWhenReceivedSmsEvent, durable, consumer-count: 0 message-count: 0
+2026-05-15 16:38:49.373 +07:00 [DBG] Declare exchange: name: SendSmsWhenReceivedSmsEvent, type: fanout, durable
+2026-05-15 16:38:49.373 +07:00 [DBG] Declare exchange: name: SendEmailWhenReceivedEmailEvent, type: fanout, durable
+2026-05-15 16:38:49.381 +07:00 [DBG] Declare exchange: name: MasstransitRabbitMQ.Contract.IntegrationEvents:DomainEvent-EmailNotificationEvent, type: fanout, durable
+2026-05-15 16:38:49.381 +07:00 [DBG] Declare exchange: name: MasstransitRabbitMQ.Contract.IntegrationEvents:DomainEvent-SmsNotificationEvent, type: fanout, durable
+2026-05-15 16:38:49.392 +07:00 [DBG] Bind queue: source: SendSmsWhenReceivedSmsEvent, destination: SendSmsWhenReceivedSmsEvent
+2026-05-15 16:38:49.398 +07:00 [DBG] Bind queue: source: SendEmailWhenReceivedEmailEvent, destination: SendEmailWhenReceivedEmailEvent
+2026-05-15 16:38:49.419 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-15 16:38:49.421 +07:00 [DBG] Bind exchange: source: MasstransitRabbitMQ.Contract.IntegrationEvents:DomainEvent-SmsNotificationEvent, destination: SendSmsWhenReceivedSmsEvent
+2026-05-15 16:38:49.424 +07:00 [INF] Hosting environment: Development
+2026-05-15 16:38:49.425 +07:00 [DBG] Bind exchange: source: MasstransitRabbitMQ.Contract.IntegrationEvents:DomainEvent-EmailNotificationEvent, destination: SendEmailWhenReceivedEmailEvent
+2026-05-15 16:38:49.430 +07:00 [INF] Content root path: D:\12. .NET CleanCode\MasstransitRabbitMQ\src\MasstransitRabbitMQ.Consumer.API
+2026-05-15 16:38:49.498 +07:00 [DBG] Consumer Ok: "rabbitmq://localhost/duyquang/SendEmailWhenReceivedEmailEvent" - amq.ctag-y1mlnEMZD7UiypJpeWbU2g
+2026-05-15 16:38:49.498 +07:00 [DBG] Consumer Ok: "rabbitmq://localhost/duyquang/SendSmsWhenReceivedSmsEvent" - amq.ctag-ghae0ZCUTHywFzhGk-J_DQ
+2026-05-15 16:38:49.505 +07:00 [DBG] Endpoint Ready: "rabbitmq://localhost/duyquang/SendEmailWhenReceivedEmailEvent"
+2026-05-15 16:38:49.507 +07:00 [DBG] Endpoint Ready: "rabbitmq://localhost/duyquang/SendSmsWhenReceivedSmsEvent"
+2026-05-15 16:38:49.513 +07:00 [INF] Bus started: "rabbitmq://localhost/duyquang"
+2026-05-15 16:39:28.809 +07:00 [INF] Configured endpoint SendEmailWhenReceivedEmailEvent, Consumer: MasstransitRabbitMQ.Consumer.API.MessageBus.Consumers.Events.SendEmailWhenReceivedEmailEventConsumer
+2026-05-15 16:39:28.867 +07:00 [INF] Configured endpoint SendSmsWhenReceivedSmsEvent, Consumer: MasstransitRabbitMQ.Consumer.API.MessageBus.Consumers.Events.SendSmsWhenReceivedSmsEventConsumer
+2026-05-15 16:39:29.181 +07:00 [DBG] Starting bus instances: IBus
+2026-05-15 16:39:29.197 +07:00 [DBG] Starting bus: "rabbitmq://localhost/duyquang"
+2026-05-15 16:39:29.322 +07:00 [DBG] Connect: guest@localhost:5672/duyquang
+2026-05-15 16:39:29.532 +07:00 [DBG] Connected: guest@localhost:5672/duyquang (address: amqp://localhost:5672, local: 50383)
+2026-05-15 16:39:29.538 +07:00 [INF] Now listening on: http://localhost:5087
+2026-05-15 16:39:29.651 +07:00 [DBG] Endpoint Ready: "rabbitmq://localhost/duyquang/AIV1057_MasstransitRabbitMQConsumerAPI_bus_6ojoyyyzjigpqonabdxmr3qhyc?temporary=true"
+2026-05-15 16:39:29.693 +07:00 [DBG] Declare queue: name: SendSmsWhenReceivedSmsEvent, durable, consumer-count: 0 message-count: 0
+2026-05-15 16:39:29.693 +07:00 [DBG] Declare queue: name: SendEmailWhenReceivedEmailEvent, durable, consumer-count: 0 message-count: 0
+2026-05-15 16:39:29.718 +07:00 [DBG] Declare exchange: name: SendSmsWhenReceivedSmsEvent, type: fanout, durable
+2026-05-15 16:39:29.720 +07:00 [DBG] Declare exchange: name: SendEmailWhenReceivedEmailEvent, type: fanout, durable
+2026-05-15 16:39:29.737 +07:00 [DBG] Declare exchange: name: MasstransitRabbitMQ.Contract.IntegrationEvents:DomainEvent-EmailNotificationEvent, type: fanout, durable
+2026-05-15 16:39:29.737 +07:00 [DBG] Declare exchange: name: MasstransitRabbitMQ.Contract.IntegrationEvents:DomainEvent-SmsNotificationEvent, type: fanout, durable
+2026-05-15 16:39:29.752 +07:00 [DBG] Bind queue: source: SendEmailWhenReceivedEmailEvent, destination: SendEmailWhenReceivedEmailEvent
+2026-05-15 16:39:29.752 +07:00 [DBG] Bind queue: source: SendSmsWhenReceivedSmsEvent, destination: SendSmsWhenReceivedSmsEvent
+2026-05-15 16:39:29.796 +07:00 [DBG] Bind exchange: source: MasstransitRabbitMQ.Contract.IntegrationEvents:DomainEvent-SmsNotificationEvent, destination: SendSmsWhenReceivedSmsEvent
+2026-05-15 16:39:29.796 +07:00 [DBG] Bind exchange: source: MasstransitRabbitMQ.Contract.IntegrationEvents:DomainEvent-EmailNotificationEvent, destination: SendEmailWhenReceivedEmailEvent
+2026-05-15 16:39:29.853 +07:00 [DBG] Consumer Ok: "rabbitmq://localhost/duyquang/SendEmailWhenReceivedEmailEvent" - amq.ctag-FkltdPDI0zOWdsEUETGExw
+2026-05-15 16:39:29.853 +07:00 [DBG] Consumer Ok: "rabbitmq://localhost/duyquang/SendSmsWhenReceivedSmsEvent" - amq.ctag-rHwLHJa0wjBnsrGMy85j3Q
+2026-05-15 16:39:29.864 +07:00 [DBG] Endpoint Ready: "rabbitmq://localhost/duyquang/SendEmailWhenReceivedEmailEvent"
+2026-05-15 16:39:29.871 +07:00 [DBG] Endpoint Ready: "rabbitmq://localhost/duyquang/SendSmsWhenReceivedSmsEvent"
+2026-05-15 16:39:29.878 +07:00 [INF] Bus started: "rabbitmq://localhost/duyquang"
+2026-05-15 16:39:29.888 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-15 16:39:29.894 +07:00 [INF] Hosting environment: Development
+2026-05-15 16:39:29.900 +07:00 [INF] Content root path: D:\12. .NET CleanCode\MasstransitRabbitMQ\src\MasstransitRabbitMQ.Consumer.API
+2026-05-15 16:39:38.291 +07:00 [INF] Received SMS Notification Event: {"Name":"Sample SMS Notification","Description":"This is a sample SMS notification event.","Type":"sms","TransactionId":"00000000-0000-0000-0000-000000000000","Id":"a2b582cb-666e-478e-a308-566c19942bd6","TimeStamp":"2026-05-15T16:39:35.8263015+07:00","$type":"SmsNotificationEvent"}
+2026-05-15 16:39:38.316 +07:00 [DBG] RECEIVE "rabbitmq://localhost/duyquang/SendSmsWhenReceivedSmsEvent" "703f0000-174d-4cd7-9818-08deb265e067" MasstransitRabbitMQ.Contract.IntegrationEvents.DomainEvent+SmsNotificationEvent MasstransitRabbitMQ.Consumer.API.MessageBus.Consumers.Events.SendSmsWhenReceivedSmsEventConsumer("00:00:02.0460770")
+2026-05-15 17:03:50.753 +07:00 [INF] Configured endpoint send-email-when-received-email-event, Consumer: MasstransitRabbitMQ.Consumer.API.MessageBus.Consumers.Events.SendEmailWhenReceivedEmailEventConsumer
+2026-05-15 17:03:50.830 +07:00 [INF] Configured endpoint send-sms-when-received-sms-event, Consumer: MasstransitRabbitMQ.Consumer.API.MessageBus.Consumers.Events.SendSmsWhenReceivedSmsEventConsumer
+2026-05-15 17:03:51.111 +07:00 [DBG] Starting bus instances: IBus
+2026-05-15 17:03:51.124 +07:00 [DBG] Starting bus: "rabbitmq://localhost/duyquang"
+2026-05-15 17:03:51.280 +07:00 [DBG] Connect: guest@localhost:5672/duyquang
+2026-05-15 17:03:51.486 +07:00 [INF] Now listening on: http://localhost:5087
+2026-05-15 17:03:51.508 +07:00 [DBG] Connected: guest@localhost:5672/duyquang (address: amqp://localhost:5672, local: 49927)
+2026-05-15 17:03:51.612 +07:00 [DBG] Endpoint Ready: "rabbitmq://localhost/duyquang/AIV1057_MasstransitRabbitMQConsumerAPI_bus_g1boyyyzjigpqjp8bdxmr4kdds?temporary=true"
+2026-05-15 17:03:51.666 +07:00 [DBG] Declare queue: name: send-email-when-received-email-event, durable, consumer-count: 0 message-count: 0
+2026-05-15 17:03:51.666 +07:00 [DBG] Declare queue: name: send-sms-when-received-sms-event, durable, consumer-count: 0 message-count: 0
+2026-05-15 17:03:51.695 +07:00 [DBG] Declare exchange: name: send-email-when-received-email-event, type: fanout, durable
+2026-05-15 17:03:51.698 +07:00 [DBG] Declare exchange: name: send-sms-when-received-sms-event, type: fanout, durable
+2026-05-15 17:03:51.714 +07:00 [DBG] Declare exchange: name: MasstransitRabbitMQ.Contract.IntegrationEvents:DomainEvent-SmsNotificationEvent, type: fanout, durable
+2026-05-15 17:03:51.714 +07:00 [DBG] Declare exchange: name: MasstransitRabbitMQ.Contract.IntegrationEvents:DomainEvent-EmailNotificationEvent, type: fanout, durable
+2026-05-15 17:03:51.742 +07:00 [DBG] Bind queue: source: send-email-when-received-email-event, destination: send-email-when-received-email-event
+2026-05-15 17:03:51.748 +07:00 [DBG] Bind queue: source: send-sms-when-received-sms-event, destination: send-sms-when-received-sms-event
+2026-05-15 17:03:51.804 +07:00 [DBG] Bind exchange: source: MasstransitRabbitMQ.Contract.IntegrationEvents:DomainEvent-EmailNotificationEvent, destination: send-email-when-received-email-event
+2026-05-15 17:03:51.839 +07:00 [DBG] Bind exchange: source: MasstransitRabbitMQ.Contract.IntegrationEvents:DomainEvent-SmsNotificationEvent, destination: send-sms-when-received-sms-event
+2026-05-15 17:03:51.916 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-15 17:03:51.929 +07:00 [INF] Hosting environment: Development
+2026-05-15 17:03:51.938 +07:00 [INF] Content root path: D:\12. .NET CleanCode\MasstransitRabbitMQ\src\MasstransitRabbitMQ.Consumer.API
+2026-05-15 17:03:51.997 +07:00 [DBG] Consumer Ok: "rabbitmq://localhost/duyquang/send-sms-when-received-sms-event" - amq.ctag-ZUNHVBp8znILePM-mfBlyQ
+2026-05-15 17:03:51.997 +07:00 [DBG] Consumer Ok: "rabbitmq://localhost/duyquang/send-email-when-received-email-event" - amq.ctag-ikOrhb5l0feDjMJ45rXlbw
+2026-05-15 17:03:52.014 +07:00 [DBG] Endpoint Ready: "rabbitmq://localhost/duyquang/send-sms-when-received-sms-event"
+2026-05-15 17:03:52.021 +07:00 [DBG] Endpoint Ready: "rabbitmq://localhost/duyquang/send-email-when-received-email-event"
+2026-05-15 17:03:52.032 +07:00 [INF] Bus started: "rabbitmq://localhost/duyquang"
+2026-05-15 17:07:47.238 +07:00 [INF] Configured endpoint send-email-when-received-email-event, Consumer: MasstransitRabbitMQ.Consumer.API.MessageBus.Consumers.Events.SendEmailWhenReceivedEmailEventConsumer
+2026-05-15 17:07:47.281 +07:00 [INF] Configured endpoint send-sms-when-received-sms-event, Consumer: MasstransitRabbitMQ.Consumer.API.MessageBus.Consumers.Events.SendSmsWhenReceivedSmsEventConsumer
+2026-05-15 17:07:47.415 +07:00 [DBG] Starting bus instances: IBus
+2026-05-15 17:07:47.421 +07:00 [DBG] Starting bus: "rabbitmq://localhost/duyquang"
+2026-05-15 17:07:47.491 +07:00 [DBG] Connect: guest@localhost:5672/duyquang
+2026-05-15 17:07:47.600 +07:00 [INF] Now listening on: http://localhost:5087
+2026-05-15 17:07:47.644 +07:00 [DBG] Connected: guest@localhost:5672/duyquang (address: amqp://localhost:5672, local: 59093)
+2026-05-15 17:07:47.694 +07:00 [DBG] Endpoint Ready: "rabbitmq://localhost/duyquang/AIV1057_MasstransitRabbitMQConsumerAPI_bus_y1nyyyyzjigpqw3ebdxmr4qodx?temporary=true"
+2026-05-15 17:07:47.718 +07:00 [DBG] Declare queue: name: send-email-when-received-email-event, durable, consumer-count: 0 message-count: 0
+2026-05-15 17:07:47.718 +07:00 [DBG] Declare queue: name: send-sms-when-received-sms-event, durable, consumer-count: 0 message-count: 0
+2026-05-15 17:07:47.746 +07:00 [DBG] Declare exchange: name: send-email-when-received-email-event, type: fanout, durable
+2026-05-15 17:07:47.746 +07:00 [DBG] Declare exchange: name: send-sms-when-received-sms-event, type: fanout, durable
+2026-05-15 17:07:47.748 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-15 17:07:47.756 +07:00 [INF] Hosting environment: Development
+2026-05-15 17:07:47.759 +07:00 [DBG] Declare exchange: name: email-notification-event, type: fanout, durable
+2026-05-15 17:07:47.759 +07:00 [DBG] Declare exchange: name: sms-notification-event, type: fanout, durable
+2026-05-15 17:07:47.764 +07:00 [INF] Content root path: D:\12. .NET CleanCode\MasstransitRabbitMQ\src\MasstransitRabbitMQ.Consumer.API
+2026-05-15 17:07:47.808 +07:00 [DBG] Bind queue: source: send-email-when-received-email-event, destination: send-email-when-received-email-event
+2026-05-15 17:07:47.818 +07:00 [DBG] Bind queue: source: send-sms-when-received-sms-event, destination: send-sms-when-received-sms-event
+2026-05-15 17:07:47.841 +07:00 [DBG] Bind exchange: source: email-notification-event, destination: send-email-when-received-email-event
+2026-05-15 17:07:47.841 +07:00 [DBG] Bind exchange: source: sms-notification-event, destination: send-sms-when-received-sms-event
+2026-05-15 17:07:47.911 +07:00 [DBG] Consumer Ok: "rabbitmq://localhost/duyquang/send-email-when-received-email-event" - amq.ctag-b3dPsNGrFgP2FQpLG6ZxxA
+2026-05-15 17:07:47.911 +07:00 [DBG] Consumer Ok: "rabbitmq://localhost/duyquang/send-sms-when-received-sms-event" - amq.ctag-v7JX26DLaPdZiQuPJPbRTQ
+2026-05-15 17:07:47.916 +07:00 [DBG] Endpoint Ready: "rabbitmq://localhost/duyquang/send-email-when-received-email-event"
+2026-05-15 17:07:47.920 +07:00 [DBG] Endpoint Ready: "rabbitmq://localhost/duyquang/send-sms-when-received-sms-event"
+2026-05-15 17:07:47.924 +07:00 [INF] Bus started: "rabbitmq://localhost/duyquang"
+2026-05-15 17:16:25.790 +07:00 [INF] Configured endpoint send-email-when-received-email-event, Consumer: MasstransitRabbitMQ.Consumer.API.MessageBus.Consumers.Events.SendEmailWhenReceivedEmailEventConsumer
+2026-05-15 17:16:25.885 +07:00 [INF] Configured endpoint send-sms-when-received-sms-event, Consumer: MasstransitRabbitMQ.Consumer.API.MessageBus.Consumers.Events.SendSmsWhenReceivedSmsEventConsumer
+2026-05-15 17:16:26.892 +07:00 [DBG] Starting bus instances: IBus
+2026-05-15 17:16:27.017 +07:00 [DBG] Starting bus: "rabbitmq://localhost/duyquang"
+2026-05-15 17:16:27.153 +07:00 [DBG] Connect: guest@localhost:5672/duyquang
+2026-05-15 17:16:27.362 +07:00 [INF] Now listening on: http://localhost:5087
+2026-05-15 17:16:27.377 +07:00 [DBG] Connected: guest@localhost:5672/duyquang (address: amqp://localhost:5672, local: 65327)
+2026-05-15 17:16:27.466 +07:00 [DBG] Endpoint Ready: "rabbitmq://localhost/duyquang/AIV1057_MasstransitRabbitMQConsumerAPI_bus_4ouoyyyzjigpxyc9bdxmr4afdi?temporary=true"
+2026-05-15 17:16:27.530 +07:00 [DBG] Declare queue: name: send-email-when-received-email-event, durable, consumer-count: 0 message-count: 0
+2026-05-15 17:16:27.530 +07:00 [DBG] Declare queue: name: send-sms-when-received-sms-event, durable, consumer-count: 0 message-count: 0
+2026-05-15 17:16:27.562 +07:00 [DBG] Declare exchange: name: send-sms-when-received-sms-event, type: fanout, durable
+2026-05-15 17:16:27.562 +07:00 [DBG] Declare exchange: name: send-email-when-received-email-event, type: fanout, durable
+2026-05-15 17:16:27.577 +07:00 [DBG] Declare exchange: name: email-notification-event, type: fanout, durable
+2026-05-15 17:16:27.577 +07:00 [DBG] Declare exchange: name: sms-notification-event, type: fanout, durable
+2026-05-15 17:16:27.598 +07:00 [DBG] Bind queue: source: send-sms-when-received-sms-event, destination: send-sms-when-received-sms-event
+2026-05-15 17:16:27.608 +07:00 [DBG] Bind queue: source: send-email-when-received-email-event, destination: send-email-when-received-email-event
+2026-05-15 17:16:27.639 +07:00 [DBG] Bind exchange: source: sms-notification-event, destination: send-sms-when-received-sms-event
+2026-05-15 17:16:27.641 +07:00 [DBG] Bind exchange: source: email-notification-event, destination: send-email-when-received-email-event
+2026-05-15 17:16:27.692 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-15 17:16:27.699 +07:00 [INF] Hosting environment: Development
+2026-05-15 17:16:27.706 +07:00 [INF] Content root path: D:\12. .NET CleanCode\MasstransitRabbitMQ\src\MasstransitRabbitMQ.Consumer.API
+2026-05-15 17:16:27.728 +07:00 [DBG] Consumer Ok: "rabbitmq://localhost/duyquang/send-email-when-received-email-event" - amq.ctag-MNHRBjP3Ff5BhfTr-k1uAA
+2026-05-15 17:16:27.728 +07:00 [DBG] Consumer Ok: "rabbitmq://localhost/duyquang/send-sms-when-received-sms-event" - amq.ctag-H4EOvc_nT4sO_WfoaFWWrQ
+2026-05-15 17:16:27.739 +07:00 [DBG] Endpoint Ready: "rabbitmq://localhost/duyquang/send-email-when-received-email-event"
+2026-05-15 17:16:27.744 +07:00 [DBG] Endpoint Ready: "rabbitmq://localhost/duyquang/send-sms-when-received-sms-event"
+2026-05-15 17:16:27.754 +07:00 [INF] Bus started: "rabbitmq://localhost/duyquang"
+2026-05-15 17:19:18.875 +07:00 [INF] Received SMS Notification Event: {"Name":"Sample SMS Notification","Description":"SMS notification event.","Type":"sms","TransactionId":"00000000-0000-0000-0000-000000000000","Id":"57306d0c-2ff4-48f8-8fd9-c239438a98dd","TimeStamp":"2026-05-15T17:19:11.7722217+07:00","$type":"SmsNotificationEvent"}
+2026-05-15 17:19:19.802 +07:00 [DBG] RECEIVE "rabbitmq://localhost/duyquang/send-sms-when-received-sms-event" "bc3b0000-174d-4cd7-930c-08deb26b689a" MasstransitRabbitMQ.Contract.IntegrationEvents.DomainEvent+SmsNotificationEvent MasstransitRabbitMQ.Consumer.API.MessageBus.Consumers.Events.SendSmsWhenReceivedSmsEventConsumer("00:00:07.5762093")
+2026-05-15 17:19:38.380 +07:00 [INF] Received Email Notification Event: {"Name":"Sample Email Notification","Description":"Email notification event.","Type":"email","TransactionId":"00000000-0000-0000-0000-000000000000","Id":"79c1d3c7-7f03-465c-963c-b66cb0f45e9c","TimeStamp":"2026-05-15T17:19:33.1962107+07:00","$type":"EmailNotificationEvent"}
+2026-05-15 17:19:38.400 +07:00 [DBG] RECEIVE "rabbitmq://localhost/duyquang/send-email-when-received-email-event" "bc3b0000-174d-4cd7-6c5b-08deb26b754b" MasstransitRabbitMQ.Contract.IntegrationEvents.DomainEvent+EmailNotificationEvent MasstransitRabbitMQ.Consumer.API.MessageBus.Consumers.Events.SendEmailWhenReceivedEmailEventConsumer("00:00:05.1402644")

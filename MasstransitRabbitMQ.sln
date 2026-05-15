@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36127.28
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution items", "Solution items", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		docker-compose.Dev.Infrastructure.yaml = docker-compose.Dev.Infrastructure.yaml
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{DFA17725-6A73-463D-8A4D-983DB5A3F059}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MasstransitRabbitMQ.Contract", "src\MasstransitRabbitMQ.Contract\MasstransitRabbitMQ.Contract.csproj", "{5AEA3736-B840-46F6-8310-5581811172CB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MasstransitRabbitMQ.Producer.API", "src\MasstransitRabbitMQ.Producer.API\MasstransitRabbitMQ.Producer.API.csproj", "{4C5CC1CD-4041-4810-B24C-45BD6F3D254B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MasstransitRabbitMQ.Consumer.API", "src\MasstransitRabbitMQ.Consumer.API\MasstransitRabbitMQ.Consumer.API.csproj", "{AC2AE4BC-1482-4078-A188-2DD027185C4B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5AEA3736-B840-46F6-8310-5581811172CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5AEA3736-B840-46F6-8310-5581811172CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5AEA3736-B840-46F6-8310-5581811172CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5AEA3736-B840-46F6-8310-5581811172CB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4C5CC1CD-4041-4810-B24C-45BD6F3D254B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4C5CC1CD-4041-4810-B24C-45BD6F3D254B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4C5CC1CD-4041-4810-B24C-45BD6F3D254B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4C5CC1CD-4041-4810-B24C-45BD6F3D254B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AC2AE4BC-1482-4078-A188-2DD027185C4B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AC2AE4BC-1482-4078-A188-2DD027185C4B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC2AE4BC-1482-4078-A188-2DD027185C4B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AC2AE4BC-1482-4078-A188-2DD027185C4B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{5AEA3736-B840-46F6-8310-5581811172CB} = {DFA17725-6A73-463D-8A4D-983DB5A3F059}
+		{4C5CC1CD-4041-4810-B24C-45BD6F3D254B} = {DFA17725-6A73-463D-8A4D-983DB5A3F059}
+		{AC2AE4BC-1482-4078-A188-2DD027185C4B} = {DFA17725-6A73-463D-8A4D-983DB5A3F059}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8A0AF923-2107-420C-A575-41FC09B24CB1}
+	EndGlobalSection
+EndGlobal
